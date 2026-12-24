@@ -7,5 +7,5 @@ One subscription link for v2ray clients (v2rayNG, v2rayN, Streisand, etc.):
 
 Collected from the public @filembad Telegram channel, deduplicated,
 filtered to GTHost network servers (AS63023 / AS30088), renamed by country
-(e.g. `US 1-gthost`), updated daily, last 30 days kept.
+(e.g. `US 1-gthost`), updated daily.
 Configs are not tested; many may be dead. Use at your own risk.
